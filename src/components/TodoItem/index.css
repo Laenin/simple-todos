@@ -1,0 +1,19 @@
+/* Write your CSS here */
+.list-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  list-style-type: none;
+}
+.title {
+  font-size: 25px;
+  color: #000000;
+}
+.button {
+  height: 40px;
+  width: 100px;
+  border-radius: 12px;
+  border: 1px solid #ff0b37;
+  color: #ff0b37;
+  margin-top: 25px;
+}
